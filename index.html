@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Niranjan T M | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.6;
+}
+
+nav{
+    background:#0f172a;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav h2{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    padding:40px;
+}
+
+.hero-content h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.hero-content h2{
+    font-weight:400;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    max-width:700px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0f172a;
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.skill-box{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:white;
+    border-radius:10px;
+    padding:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.project-card h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.timeline{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:10px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:2.2rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Niranjan T M</h2>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#internship">Internship</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Niranjan T M</h1>
+        <h2>Computer Science Engineering Student | Machine Learning Enthusiast | Software Developer</h2>
+
+        <p>
+            Passionate about building intelligent systems using Machine Learning,
+            Data Analytics, and Web Technologies. Interested in solving
+            real-world problems through technology and continuous learning.
+        </p>
+
+        <a href="#projects" class="btn">View Projects</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+        <p>
+            I am a Computer Science Engineering student with a strong interest
+            in Artificial Intelligence, Machine Learning, Data Analytics,
+            and Software Development.
+            I enjoy developing data-driven solutions that address practical
+            challenges in education, agriculture, and tourism.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+
+        <div class="skill-box">
+            <h3>Programming Languages</h3>
+            <p>Java, Python, SQL, JavaScript</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Web Technologies</h3>
+            <p>HTML5, CSS3, JavaScript</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Machine Learning</h3>
+            <p>Machine Learning, Predictive Analytics, Data Visualization</p>
+        </div>
+
+        <div class="skill-box">
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code, MySQL, Power BI, RapidMiner</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>Student Burnout Prediction System</h3>
+            <p>
+                Developed a machine learning model to identify burnout risk
+                among students based on academic workload and stress indicators.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Tourism Demand Forecasting</h3>
+            <p>
+                Built a predictive analytics system to forecast tourism demand
+                using historical travel datasets.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Predictive Crop Growth Monitoring</h3>
+            <p>
+                Smart agriculture solution integrating sensors and analytics
+                for crop monitoring and irrigation optimization.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>ai-data-cleaning-environment</h3>
+            <p>
+                Developed an AI-powered tool that automatically cleans datasets,
+                 detects data quality issues, and generates a Data Quality Score.
+             Improved data reliability through automated preprocessing, validation, 
+             and actionable quality insights.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="internship">
+    <h2 class="section-title">Internship Experience</h2>
+
+    <div class="timeline">
+        <h3>Professional Developer Internship</h3>
+        <br>
+
+        <ul>
+            <li>Developed professional GitHub workflows.</li>
+            <li>Learned collaborative software development practices.</li>
+            <li>Implemented version control using Git and GitHub.</li>
+            <li>Built and deployed web-based applications.</li>
+            <li>Enhanced project documentation and presentation skills.</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Achievements</h2>
+
+    <div class="timeline">
+        <ul>
+            <li>Completed multiple Machine Learning projects.</li>
+            <li>Developed predictive analytics dashboards.</li>
+            <li>Built data visualization solutions using Power BI.</li>
+            <li>Worked on real-world forecasting and prediction systems.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact">
+        <p><strong>Name:</strong> Niranjan T M</p>
+        <p><strong>Email:</strong> niranjantmniru2006@gmail.com</p>
+        <p><strong>Phone:</strong> +91 8884695515</p>
+        <p><strong>GitHub: Niranjan2006-hp</strong></p>
+        <p><strong>LinkedIn:</strong> https://www.linkedin.com/in/niranjan-t-m-70771137a?utm_source=share_via&utm_content=profile&utm_medium=member_android</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Niranjan T M | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
